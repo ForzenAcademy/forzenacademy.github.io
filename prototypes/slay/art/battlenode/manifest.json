@@ -1,0 +1,299 @@
+{
+  "sourceProject": "../battlenode",
+  "matches": [
+    {
+      "kind": "crow",
+      "name": "Wand",
+      "sourceKind": "wand",
+      "sourceName": "Wand",
+      "sourcePath": "nodes/wand.webp",
+      "path": "/art/battlenode/nodes/wand.webp",
+      "sha256": "8d8084dfaf2f252ce8f830a8ff935515c935501f8f6e30a2e666da8c3189ea45",
+      "bytes": 46814
+    },
+    {
+      "kind": "iron-sword",
+      "name": "Iron Sword",
+      "sourceKind": "sword",
+      "sourceName": "Iron Sword",
+      "sourcePath": "nodes/iron-sword.webp",
+      "path": "/art/battlenode/nodes/iron-sword.webp",
+      "sha256": "156bf50b03e30a8af827610fdc155c80affc2199ef5d3a79b180b356ac978f0f",
+      "bytes": 35692
+    },
+    {
+      "kind": "fireball",
+      "name": "Fireball",
+      "sourceKind": "fireball",
+      "sourceName": "Fireball",
+      "sourcePath": "nodes/fireball.webp",
+      "path": "/art/battlenode/nodes/fireball.webp",
+      "sha256": "25ca2e656bf37964c6be0dc99abb412061340d27a651bc5e2e4a5dbf98fd3598",
+      "bytes": 40450
+    },
+    {
+      "kind": "mend",
+      "name": "Potion",
+      "sourceKind": "potion",
+      "sourceName": "Potion",
+      "sourcePath": "nodes/potion.webp",
+      "path": "/art/battlenode/nodes/potion.webp",
+      "sha256": "c2359bef9ee4e406fc64ebae512b5ec7c39492198a7067cb1b2f2c30134e3433",
+      "bytes": 39674
+    },
+    {
+      "kind": "buckler",
+      "name": "Buckler",
+      "sourceKind": "bucker",
+      "sourceName": "Buckler",
+      "sourcePath": "nodes/buckler.webp",
+      "path": "/art/battlenode/nodes/buckler.webp",
+      "sha256": "385766e33d2919658ef612e32434238718592fdd8ca04852b3d99dde07199d7d",
+      "bytes": 47086
+    },
+    {
+      "kind": "power",
+      "name": "Power",
+      "sourceKind": "damage",
+      "sourceName": "Power",
+      "sourcePath": "nodes/power-10.webp",
+      "path": "/art/battlenode/nodes/power-10.webp",
+      "sha256": "07bb978ed57667e137626a2b8b5b53d45ffdd00ca4f1dc1c90a0ace3a69435d9",
+      "bytes": 44330
+    },
+    {
+      "kind": "momentum",
+      "name": "Momentum",
+      "sourceKind": "momentum",
+      "sourceName": "Momentum",
+      "sourcePath": "nodes/momentum.webp",
+      "path": "/art/battlenode/nodes/momentum.webp",
+      "sha256": "cf415478817fee74536b38c8dfa2ab8f4b0e0f5ba1dbd3a9fde74d2ed0442493",
+      "bytes": 76382
+    },
+    {
+      "kind": "third-strike",
+      "name": "Third Strike",
+      "sourceKind": "third-strike",
+      "sourceName": "Third Strike",
+      "sourcePath": "nodes/third-strike.webp",
+      "path": "/art/battlenode/nodes/third-strike.webp",
+      "sha256": "a9d82664fb13b9f6318d0cad81df7148dbdafbfc0bee5ebbbae97a1a1f1e1b47",
+      "bytes": 71516
+    },
+    {
+      "kind": "speed",
+      "name": "Speed",
+      "sourceKind": "speed",
+      "sourceName": "Speed",
+      "sourcePath": "nodes/attack-speed.webp",
+      "path": "/art/battlenode/nodes/attack-speed.webp",
+      "sha256": "7405d8eef3cd020829c67ab4a5e723a05c70b9095c4b215231c7b18ac9632aba",
+      "bytes": 36050
+    },
+    {
+      "kind": "crit-chance",
+      "name": "Crit Chance",
+      "sourceKind": "crit",
+      "sourceName": "Crit Chance",
+      "sourcePath": "nodes/crit-chance.webp",
+      "path": "/art/battlenode/nodes/crit-chance.webp",
+      "sha256": "07e3594a924df91e5726b76a7033c482e5242a99594be0dfa1f12ba0deffc74f",
+      "bytes": 53070
+    },
+    {
+      "kind": "lifesteal",
+      "name": "Lifesteal",
+      "sourceKind": "lifesteal",
+      "sourceName": "Lifesteal",
+      "sourcePath": "nodes/lifesteal.webp",
+      "path": "/art/battlenode/nodes/lifesteal.webp",
+      "sha256": "63d92de9d01042d84667bdb38df6fbcc8f6d5dc87b5d540f1c7aa249e4db0e21",
+      "bytes": 25062
+    },
+    {
+      "kind": "bleed",
+      "name": "Bleed",
+      "sourceKind": "bleed",
+      "sourceName": "Bleed",
+      "sourcePath": "nodes/bleed.webp",
+      "path": "/art/battlenode/nodes/bleed.webp",
+      "sha256": "5d2596286e68ca2d561c7865f9f36ef4b9f00b382f30e2f0a5e3521419142522",
+      "bytes": 24630
+    },
+    {
+      "kind": "burn",
+      "name": "Burn",
+      "sourceKind": "burn",
+      "sourceName": "Burn",
+      "sourcePath": "nodes/burn.webp",
+      "path": "/art/battlenode/nodes/burn.webp",
+      "sha256": "84e33518ea8e0c8d84426e2a0d95f8bf77c7f623d1bb536bcf8a677be4f970fc",
+      "bytes": 33462
+    },
+    {
+      "kind": "tainted-strike",
+      "name": "Tainted Strike",
+      "sourceKind": "tainted-strike",
+      "sourceName": "Tainted Strike",
+      "sourcePath": "nodes/tainted-strike.webp",
+      "path": "/art/battlenode/nodes/tainted-strike.webp",
+      "sha256": "3cc4d8d166e6bd88bac10065a9fefdd475c3fe6031da91d7892032325df07a9e",
+      "bytes": 55536
+    },
+    {
+      "kind": "reloader",
+      "name": "Reloader",
+      "sourceKind": "reloader",
+      "sourceName": "Reloader",
+      "sourcePath": "nodes/reloader.webp",
+      "path": "/art/battlenode/nodes/reloader.webp",
+      "sha256": "26ce9d57900240260c04f4f23c60090832efbfb3b066a0eb9dbd41ad7fc60151",
+      "bytes": 60018
+    },
+    {
+      "kind": "barrier",
+      "name": "Barrier",
+      "sourceKind": "barrier",
+      "sourceName": "Barrier",
+      "sourcePath": "nodes/barrier.webp",
+      "path": "/art/battlenode/nodes/barrier.webp",
+      "sha256": "0fe9a790171bcaeecf47e4853cef9a4c59dea920f1605d6fa6934ccbf5a58f35",
+      "bytes": 46172
+    },
+    {
+      "kind": "exp-gem",
+      "name": "EXP Gem",
+      "sourceKind": "exp-jewel",
+      "sourceName": "Exp Jewel",
+      "sourcePath": "nodes/exp-jewel.webp",
+      "path": "/art/battlenode/nodes/exp-jewel.webp",
+      "sha256": "c4894d31d77cd37955a5b92989ab453e2b571657b3e73550afe7b33baf0a0240",
+      "bytes": 52096
+    },
+    {
+      "kind": "pistol",
+      "name": "Pistol",
+      "sourceKind": "pistol",
+      "sourceName": "Pistol",
+      "sourcePath": "nodes/pistol.webp",
+      "path": "/art/battlenode/nodes/pistol.webp",
+      "sha256": "4d9e6942cc87155758446ed2475b6622d498aa62dfae2ea7ac58cc777faeafd1",
+      "bytes": 42432
+    },
+    {
+      "kind": "flare-storm",
+      "name": "Flare Storm",
+      "sourceKind": "flare-storm",
+      "sourceName": "Flare Storm",
+      "sourcePath": "nodes/flare-storm.webp",
+      "path": "/art/battlenode/nodes/flare-storm.webp",
+      "sha256": "c67cd7a4ec8c753e06e1ad03578971d8b1a4246b6a35997a0727d2658d73ed5b",
+      "bytes": 55196
+    },
+    {
+      "kind": "arcane-wand",
+      "name": "Arcane Wand",
+      "sourceKind": "arcane-wand",
+      "sourceName": "Arcane Wand",
+      "sourcePath": "nodes/arcane-wand.webp",
+      "path": "/art/battlenode/nodes/arcane-wand.webp",
+      "sha256": "8879dc4676ae874bea004af170c00a151c73f945ff3b7e601ec80f5adc4fcb4b",
+      "bytes": 53802
+    },
+    {
+      "kind": "elixir",
+      "name": "Elixir",
+      "sourceKind": "elixir",
+      "sourceName": "Elixir",
+      "sourcePath": "nodes/elixir.webp",
+      "path": "/art/battlenode/nodes/elixir.webp",
+      "sha256": "89ab740c060bdd50091af5df9e7382f163e430880eb637eb86c5c3f4a4c2c0d0",
+      "bytes": 60960
+    }
+  ],
+  "unmatchedCards": [
+    {
+      "kind": "wisp",
+      "name": "Ember Wisp"
+    },
+    {
+      "kind": "gravity-orb",
+      "name": "Gravity Orb"
+    },
+    {
+      "kind": "spark",
+      "name": "Firebolt"
+    },
+    {
+      "kind": "frostbolt",
+      "name": "Frostbolt"
+    },
+    {
+      "kind": "ward",
+      "name": "Shield"
+    },
+    {
+      "kind": "cinderstone",
+      "name": "Fire Gem"
+    },
+    {
+      "kind": "enchant",
+      "name": "Enchant"
+    },
+    {
+      "kind": "buff",
+      "name": "Buff"
+    },
+    {
+      "kind": "arcane-forge",
+      "name": "Arcane Forge"
+    },
+    {
+      "kind": "empower",
+      "name": "Empower"
+    }
+  ],
+  "enemies": {
+    "name": "Bat",
+    "kinds": [
+      "imp",
+      "sentinel",
+      "wraith"
+    ],
+    "sourcePath": "enemy-bat.webp",
+    "path": "/art/battlenode/enemy-bat.webp",
+    "sha256": "3313212fa255beb67ea0f36e12a2f78bb670e33fdf95b59ae6e606ad29f2a47d",
+    "bytes": 64124
+  },
+  "interfaceAssets": [
+    {
+      "sourcePath": "sarah-mage.webp",
+      "path": "/art/battlenode/sarah-mage.webp",
+      "bytes": 281294,
+      "sha256": "e687b1c49f8a3821a080af8e4d490215c533a696f26a3d0a3b666d5b848e0204"
+    },
+    {
+      "sourcePath": "magic-tower-bg.webp",
+      "path": "/art/battlenode/magic-tower-bg.webp",
+      "bytes": 213070,
+      "sha256": "cd4c2ca1afb47c7cf67576aab04df84914b94a3b90143ced621317a64cdbc09b"
+    },
+    {
+      "sourcePath": "nodes/arcane-tome.webp",
+      "path": "/art/battlenode/nodes/arcane-tome.webp",
+      "bytes": 52624,
+      "sha256": "28640a0dbcf4df47fac34c51256085bea3b2646875cd53ea159a5f74d14f921c"
+    }
+  ],
+  "additionalEnemies": [
+    {
+      "kind": "death",
+      "name": "Death",
+      "sourcePath": "enemy-death.webp",
+      "path": "/art/battlenode/enemy-death.webp",
+      "sha256": "4259530ef0eefe08c325f6f62bcd6ead040bfbe40562c6806c3ffb0e2c4fb1cc",
+      "bytes": 122092
+    }
+  ]
+}

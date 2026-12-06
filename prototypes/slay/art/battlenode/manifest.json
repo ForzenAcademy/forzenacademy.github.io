@@ -210,6 +210,26 @@
       "path": "/art/battlenode/nodes/elixir.webp",
       "sha256": "89ab740c060bdd50091af5df9e7382f163e430880eb637eb86c5c3f4a4c2c0d0",
       "bytes": 60960
+    },
+    {
+      "kind": "aegis",
+      "name": "Aegis",
+      "sourceKind": "aegis",
+      "sourceName": "Aegis",
+      "sourcePath": "nodes/aegis.webp",
+      "path": "/art/battlenode/nodes/aegis.webp",
+      "sha256": "3a3e979c01b872a0735f556621fc0c06c7d8932ffdcb67b7640af368626d8b71",
+      "bytes": 65542
+    },
+    {
+      "kind": "cloak-and-dagger",
+      "name": "Cloak and Dagger",
+      "sourceKind": "cloak-and-dagger",
+      "sourceName": "Cloak and Dagger",
+      "sourcePath": "nodes/cloak-and-dagger.webp",
+      "path": "/art/battlenode/nodes/cloak-and-dagger.webp",
+      "sha256": "38bf4fc8d5fdb7821d3305b5ca88cff66084c55470fae7d633d6c4952521775a",
+      "bytes": 40402
     }
   ],
   "unmatchedCards": [

@@ -280,6 +280,26 @@
       "path": "/art/battlenode/nodes/devourer.webp",
       "sha256": "03b2227387632bccdf37e29a1bc276b4443495d19bf8d92cd0aaa91e2447773c",
       "bytes": 67724
+    },
+    {
+      "kind": "river-force",
+      "name": "River Force",
+      "sourceKind": "river-force",
+      "sourceName": "River Force",
+      "sourcePath": "nodes/river-force.webp",
+      "path": "/art/battlenode/nodes/river-force.webp",
+      "sha256": "b94d9119c760d97859fe2518cb18797f2979ee9508ef3b3181dda90fba941b04",
+      "bytes": 72148
+    },
+    {
+      "kind": "trident",
+      "name": "Trident",
+      "sourceKind": "trident",
+      "sourceName": "Trident",
+      "sourcePath": "nodes/trident.webp",
+      "path": "/art/battlenode/nodes/trident.webp",
+      "sha256": "3ff7d1bc6554b030c13bd535bb207b3e4cc3808d244d5d810b436b6963a47947",
+      "bytes": 45516
     }
   ],
   "unmatchedCards": [

@@ -1,10 +1,6 @@
 # Local fonts
 
-Variable Latin WOFF2 fonts served by this app. No external font requests are made at runtime.
+The exact variable WOFF2 fonts bundled with Battlenode, copied from its `public/fonts` directory with their SIL Open Font Licenses. Fonts are served locally with no external requests.
 
-Obtained from the [Google Fonts stylesheet](https://fonts.googleapis.com/css2?family=Figtree:wght@300..900&family=Nunito:wght@200..1000&display=swap). Original SIL Open Font License files are included alongside each font.
-
-- [Figtree-Variable-latin.woff2](https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DaRvzig.woff2) — SHA-256 `8330490a01c60c196eae00b823de8102275aaa5862e7b76a7af21b8745338928`
-- [Figtree-OFL.txt](https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/OFL.txt) — SHA-256 `140d37233e7f3ce7313798befa9600893bcceaf41a55fa0fa5ad52f7f657a268`
-- [Nunito-Variable-latin.woff2](https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaBTMnFcQ.woff2) — SHA-256 `20fc9b6fc618e7c3c68d3ac750a2a5dfbceb8521675458d2cea580b5693e4798`
-- [Nunito-OFL.txt](https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/OFL.txt) — SHA-256 `580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65`
+- `figtree-variable.woff2` — Figtree, weights 300–900. Titles and body text. SHA-256 `7aaf9a3a2655487c766c9f3ad645dc3833b96415ce21e04d77120471d022e077`.
+- `nunito-rounded-variable.woff2` — Nunito, weights 200–1000. Numbers and compact labels. SHA-256 `0bf08a1f4aeb85670bc9a32b5283f5e0ee75fd04fc714c5a037d50a30827e756`.

@@ -300,6 +300,36 @@
       "path": "/art/battlenode/nodes/trident.webp",
       "sha256": "3ff7d1bc6554b030c13bd535bb207b3e4cc3808d244d5d810b436b6963a47947",
       "bytes": 45516
+    },
+    {
+      "kind": "arcane-nexus",
+      "name": "Arcane Nexus",
+      "sourceKind": "arcane-nexus",
+      "sourceName": "Arcane Nexus",
+      "sourcePath": "nodes/arcane-nexus.webp",
+      "path": "/art/battlenode/nodes/arcane-nexus.webp",
+      "sha256": "0ee3e072748ffe626eddae5ae611239512bd0e32b2b133dd8a43db4955501634",
+      "bytes": 57960
+    },
+    {
+      "kind": "repeater",
+      "name": "Repeater",
+      "sourceKind": "repeater",
+      "sourceName": "Repeater",
+      "sourcePath": "nodes/repeater.webp",
+      "path": "/art/battlenode/nodes/repeater.webp",
+      "sha256": "7d8e7242d0ae1df534a6f0f2788bbdd6b136b2c72c3bbc0b3413dedb6c891bc3",
+      "bytes": 89372
+    },
+    {
+      "kind": "chain-lightning",
+      "name": "Chain Lightning",
+      "sourceKind": "chain-lightning",
+      "sourceName": "Chain Lightning",
+      "sourcePath": "nodes/chain-lightning.webp",
+      "path": "/art/battlenode/nodes/chain-lightning.webp",
+      "bytes": 36250,
+      "sha256": "491e871d84507771eb966ae7b6d3c376d2ef8582529d55f3f54e20f135cc1cb9"
     }
   ],
   "unmatchedCards": [
@@ -374,6 +404,18 @@
       "path": "/art/battlenode/nodes/arcane-tome.webp",
       "bytes": 52624,
       "sha256": "28640a0dbcf4df47fac34c51256085bea3b2646875cd53ea159a5f74d14f921c"
+    },
+    {
+      "sourcePath": "bryce-thunder-mage.webp",
+      "path": "/art/battlenode/bryce-thunder-mage.webp",
+      "bytes": 208900,
+      "sha256": "b11ef9e550019d4cd593fcf9be62f0b8225909b2d48f08498b25dfd298f69162"
+    },
+    {
+      "sourcePath": "nodes/overcharger.webp",
+      "path": "/art/battlenode/nodes/overcharger.webp",
+      "bytes": 65610,
+      "sha256": "35177bd7b6158906c2b00676ac92185df485447cff71aeaf5eb8c9d6db2b7d09"
     }
   ],
   "additionalEnemies": [

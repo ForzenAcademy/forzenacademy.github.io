@@ -230,6 +230,56 @@
       "path": "/art/battlenode/nodes/cloak-and-dagger.webp",
       "sha256": "38bf4fc8d5fdb7821d3305b5ca88cff66084c55470fae7d633d6c4952521775a",
       "bytes": 40402
+    },
+    {
+      "kind": "nightblade",
+      "name": "Nightblade",
+      "sourceKind": "nightblade",
+      "sourceName": "Nightblade",
+      "sourcePath": "nodes/nightblade.webp",
+      "path": "/art/battlenode/nodes/nightblade.webp",
+      "sha256": "e715c99cd95692f33dc85c19ee9b621e162e4b3c88b7fd8cbda3cc720b7a7c7b",
+      "bytes": 69022
+    },
+    {
+      "kind": "wind-blade",
+      "name": "Wind Blade",
+      "sourceKind": "wind-blade",
+      "sourceName": "Wind Blade",
+      "sourcePath": "nodes/wind-blade.webp",
+      "path": "/art/battlenode/nodes/wind-blade.webp",
+      "sha256": "2a8a86bc0c84807c9c66d8d37f595bd92b25e15eeaa60195c20f44e1fe60bfc9",
+      "bytes": 46754
+    },
+    {
+      "kind": "tornado",
+      "name": "Tornado",
+      "sourceKind": "tornado",
+      "sourceName": "Tornado",
+      "sourcePath": "nodes/tornado.webp",
+      "path": "/art/battlenode/nodes/tornado.webp",
+      "sha256": "a183419d3458905100ae5e07f96890e992e9d8acee1ddce42eb18d5ce12bfabf",
+      "bytes": 41380
+    },
+    {
+      "kind": "phoenix",
+      "name": "Phoenix",
+      "sourceKind": "phoenix",
+      "sourceName": "Phoenix",
+      "sourcePath": "nodes/phoenix.webp",
+      "path": "/art/battlenode/nodes/phoenix.webp",
+      "sha256": "134e0a059e1d757af24dd4ca1ecefea7f49c472ef746644700ad7edb07b165ce",
+      "bytes": 85446
+    },
+    {
+      "kind": "devourer",
+      "name": "Devourer",
+      "sourceKind": "devourer",
+      "sourceName": "Devourer",
+      "sourcePath": "nodes/devourer.webp",
+      "path": "/art/battlenode/nodes/devourer.webp",
+      "sha256": "03b2227387632bccdf37e29a1bc276b4443495d19bf8d92cd0aaa91e2447773c",
+      "bytes": 67724
     }
   ],
   "unmatchedCards": [

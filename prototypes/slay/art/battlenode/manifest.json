@@ -330,6 +330,86 @@
       "path": "/art/battlenode/nodes/chain-lightning.webp",
       "bytes": 36250,
       "sha256": "491e871d84507771eb966ae7b6d3c376d2ef8582529d55f3f54e20f135cc1cb9"
+    },
+    {
+      "kind": "mutagen",
+      "name": "Mutagen",
+      "sourceKind": "mutagen",
+      "sourceName": "Mutagen",
+      "sourcePath": "nodes/mutagen.webp",
+      "path": "/art/battlenode/nodes/mutagen.webp",
+      "sha256": "867c1ac695f0e7e788a6e2190169414c0ba17c8beeb3426aeaab5bee4e15113e",
+      "bytes": 62332
+    },
+    {
+      "kind": "healing-orb",
+      "name": "Healing Orb",
+      "sourceKind": "healing-orb",
+      "sourceName": "Healing Orb",
+      "sourcePath": "nodes/healing-orb.webp",
+      "path": "/art/battlenode/nodes/healing-orb.webp",
+      "sha256": "a777e55b4d829483be8d67d51a8238b0a4a41e26678349f8d88c901ec490c509",
+      "bytes": 40226
+    },
+    {
+      "kind": "dark-orb",
+      "name": "Dark Orb",
+      "sourceKind": "dark-orb",
+      "sourceName": "Dark Orb",
+      "sourcePath": "nodes/dark-orb.webp",
+      "path": "/art/battlenode/nodes/dark-orb.webp",
+      "sha256": "8fc77bfb9335f43bc361c30e1b242fb2e27feff4bd11e94255d698245315fb4b",
+      "bytes": 45112
+    },
+    {
+      "kind": "blood-bank",
+      "name": "Blood Bank",
+      "sourceKind": "blood-bank",
+      "sourceName": "Blood Bank",
+      "sourcePath": "nodes/blood-bank.webp",
+      "path": "/art/battlenode/nodes/blood-bank.webp",
+      "sha256": "8df94325c8f5c1f90384733ca0d418e246d6898d6684f2a5e06962034c6ddf65",
+      "bytes": 44200
+    },
+    {
+      "kind": "katana",
+      "name": "Katana",
+      "sourceKind": "katana",
+      "sourceName": "Katana",
+      "sourcePath": "nodes/katana.webp",
+      "path": "/art/battlenode/nodes/katana.webp",
+      "sha256": "2a957dfe67140ae24f9feb048be8d34cccc6413a854473c1e72d2b2bc714926b",
+      "bytes": 47924
+    },
+    {
+      "kind": "masamune",
+      "name": "Masamune",
+      "sourceKind": "masamune",
+      "sourceName": "Masamune",
+      "sourcePath": "nodes/masamune.webp",
+      "path": "/art/battlenode/nodes/masamune.webp",
+      "sha256": "809a9a146fd10f0466aa63e4d83328efdad8ea2b6c4249af8c2904dc478b7925",
+      "bytes": 50926
+    },
+    {
+      "kind": "silver-rapier",
+      "name": "Silver Rapier",
+      "sourceKind": "rapier",
+      "sourceName": "Silver Rapier",
+      "sourcePath": "nodes/silver-rapier.webp",
+      "path": "/art/battlenode/nodes/silver-rapier.webp",
+      "sha256": "11b6085499450b6ab6d1ac6572ceb03c3e3623fcfa00f0fc7a18969b1143eea0",
+      "bytes": 56744
+    },
+    {
+      "kind": "heavens-edge",
+      "name": "Heaven's Edge",
+      "sourceKind": "heavens-edge",
+      "sourceName": "Heaven's Edge",
+      "sourcePath": "nodes/heavens-edge.webp",
+      "path": "/art/battlenode/nodes/heavens-edge.webp",
+      "sha256": "979c8d009e27bdafa3c8524d188e5a68fe835bae9bd073fcb8afafc51d03eca0",
+      "bytes": 75768
     }
   ],
   "unmatchedCards": [

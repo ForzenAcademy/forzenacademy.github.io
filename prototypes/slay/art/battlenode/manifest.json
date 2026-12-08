@@ -506,6 +506,22 @@
       "path": "/art/battlenode/enemy-death.webp",
       "sha256": "4259530ef0eefe08c325f6f62bcd6ead040bfbe40562c6806c3ffb0e2c4fb1cc",
       "bytes": 122092
+    },
+    {
+      "kind": "rat",
+      "name": "Rat",
+      "sourcePath": "enemy-rat.webp",
+      "path": "/art/battlenode/enemy-rat.webp",
+      "sha256": "1b523a9c63a523bcad18ee0deeb7dbad3af36ce750700512a3cb2ac0ababa527",
+      "bytes": 47326
+    },
+    {
+      "kind": "skeleton",
+      "name": "Skeleton",
+      "sourcePath": "enemy-skeleton.webp",
+      "path": "/art/battlenode/enemy-skeleton.webp",
+      "sha256": "c04b190cc053959a81bbe41a6306e42c9e1f2f6f569351601d81ed5e8c051c7a",
+      "bytes": 57114
     }
   ]
 }

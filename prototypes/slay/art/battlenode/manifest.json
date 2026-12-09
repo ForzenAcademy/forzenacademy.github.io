@@ -410,6 +410,26 @@
       "path": "/art/battlenode/nodes/heavens-edge.webp",
       "sha256": "979c8d009e27bdafa3c8524d188e5a68fe835bae9bd073fcb8afafc51d03eca0",
       "bytes": 75768
+    },
+    {
+      "kind": "time-warp",
+      "name": "Time Warp",
+      "sourceKind": "time-warp",
+      "sourceName": "Time Warp",
+      "sourcePath": "nodes/time-warp.webp",
+      "path": "/art/battlenode/nodes/time-warp.webp",
+      "sha256": "b9d722fee6fe662b811889c3927646235d2356554bfa8c4ed36446d12143d4ea",
+      "bytes": 33790
+    },
+    {
+      "kind": "deadeye",
+      "name": "Deadeye",
+      "sourceKind": "deadeye",
+      "sourceName": "Deadeye",
+      "sourcePath": "nodes/deadeye.webp",
+      "path": "/art/battlenode/nodes/deadeye.webp",
+      "sha256": "bbed3bd398c41f7ae808fc1fa994c6f93564235e200d3a6d257d238bd8db9898",
+      "bytes": 41832
     }
   ],
   "unmatchedCards": [

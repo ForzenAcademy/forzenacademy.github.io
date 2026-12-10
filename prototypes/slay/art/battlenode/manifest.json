@@ -430,6 +430,56 @@
       "path": "/art/battlenode/nodes/deadeye.webp",
       "sha256": "bbed3bd398c41f7ae808fc1fa994c6f93564235e200d3a6d257d238bd8db9898",
       "bytes": 41832
+    },
+    {
+      "kind": "relentless",
+      "name": "Relentless",
+      "sourceKind": "relentless",
+      "sourceName": "Relentless",
+      "sourcePath": "nodes/relentless.webp",
+      "path": "/art/battlenode/nodes/relentless.webp",
+      "sha256": "5804b9a91642c425c85b603bf4730b8c2442f21bf0be38704a8a797c078200fc",
+      "bytes": 103200
+    },
+    {
+      "kind": "power-plus",
+      "name": "Power+",
+      "sourceKind": "damage-plus",
+      "sourceName": "Power+",
+      "sourcePath": "nodes/power-plus.webp",
+      "path": "/art/battlenode/nodes/power-plus.webp",
+      "sha256": "112f2bffc0e2b67858993daf16a6d3bb3fc118df7c6b0c96d14fdc903194b636",
+      "bytes": 52516
+    },
+    {
+      "kind": "spirit-wolf",
+      "name": "Spirit Wolf",
+      "sourceKind": "swift",
+      "sourceName": "Spirit Wolf",
+      "sourcePath": "enemy-spirit-wolf-restyled.webp",
+      "path": "/art/battlenode/enemy-spirit-wolf.webp",
+      "sha256": "e4540f07c518df765250a59929f6743501818a5446fc07244292ca9b385262ce",
+      "bytes": 180412
+    },
+    {
+      "kind": "spirit-bell",
+      "name": "Spirit Bell",
+      "sourceKind": "spirit-bell",
+      "sourceName": "Spirit Bell",
+      "sourcePath": "enemy-haunted-bell-night.webp",
+      "path": "/art/battlenode/enemy-spirit-bell.webp",
+      "sha256": "e034dc45f0b9a17544a9db5e3e891c1d109e663cc69fc0e1ff2090efa2989d04",
+      "bytes": 89508
+    },
+    {
+      "kind": "avatar",
+      "name": "Avatar",
+      "sourceKind": "elemental-attunement",
+      "sourceName": "Avatar",
+      "sourcePath": "nodes/avatar.webp",
+      "path": "/art/battlenode/nodes/avatar.webp",
+      "sha256": "782903b76d7afbc5e64400069c5eeac4c6aadcd2ce66db19d1ed9e4144227972",
+      "bytes": 85088
     }
   ],
   "unmatchedCards": [

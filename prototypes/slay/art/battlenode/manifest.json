@@ -480,6 +480,136 @@
       "path": "/art/battlenode/nodes/avatar.webp",
       "sha256": "782903b76d7afbc5e64400069c5eeac4c6aadcd2ce66db19d1ed9e4144227972",
       "bytes": 85088
+    },
+    {
+      "kind": "neurotoxin",
+      "name": "Neurotoxin",
+      "sourceKind": "neurotoxin",
+      "sourceName": "Neurotoxin",
+      "sourcePath": "nodes/neurotoxin.webp",
+      "path": "/art/battlenode/nodes/neurotoxin.webp",
+      "sha256": "5ca301ddb8842bdb127d102f9eaa01a1d1578cab447baaf8e3ebe5856d83e035",
+      "bytes": 70652
+    },
+    {
+      "kind": "riptide",
+      "name": "Riptide",
+      "sourceKind": "riptide",
+      "sourceName": "Riptide",
+      "sourcePath": "nodes/riptide.webp",
+      "path": "/art/battlenode/nodes/riptide.webp",
+      "sha256": "6d64d76baf1efc56589aac78bcf120c027554df396ed6fed18161f0b77ed7c19",
+      "bytes": 114704
+    },
+    {
+      "kind": "greataxe",
+      "name": "Greataxe",
+      "sourceKind": "greataxe",
+      "sourceName": "Greataxe",
+      "sourcePath": "nodes/greataxe.webp",
+      "path": "/art/battlenode/nodes/greataxe.webp",
+      "sha256": "c8532ba6e310a7cb60768ee2dd4a927ac8721d61da0d8cd80724850c2454274f",
+      "bytes": 53654
+    },
+    {
+      "kind": "bloodreaver",
+      "name": "Bloodreaver",
+      "sourceKind": "bloodreaver",
+      "sourceName": "Bloodreaver",
+      "sourcePath": "nodes/bloodreaver.webp",
+      "path": "/art/battlenode/nodes/bloodreaver.webp",
+      "sha256": "f06d4521f6371912f45eec51b79ea08dd2fc6eae7563a567f7a1d066a55407b7",
+      "bytes": 85696
+    },
+    {
+      "kind": "dagger",
+      "name": "Dagger",
+      "sourceKind": "dagger",
+      "sourceName": "Dagger",
+      "sourcePath": "nodes/dagger.webp",
+      "path": "/art/battlenode/nodes/dagger.webp",
+      "sha256": "00db77f7eeb1a2e2c7711560948972c4c4b07e3ab76fa923eb4ed97a795434d2",
+      "bytes": 34094
+    },
+    {
+      "kind": "twin-daggers",
+      "name": "Twin Daggers",
+      "sourceKind": "twin-daggers",
+      "sourceName": "Twin Daggers",
+      "sourcePath": "nodes/twin-daggers.webp",
+      "path": "/art/battlenode/nodes/twin-daggers.webp",
+      "sha256": "60ab4dbb82e788be063c018b3bc275efb909bc3167bfaa2610fd46067d6283ba",
+      "bytes": 61188
+    },
+    {
+      "kind": "salvager",
+      "name": "Salvager",
+      "sourceKind": "salvager",
+      "sourceName": "Salvager",
+      "sourcePath": "nodes/salvagar.webp",
+      "path": "/art/battlenode/nodes/salvager.webp",
+      "sha256": "d8496ca0f006d4191cb9216dab354bd0b654268b47b308e18c352ece1ff0868c",
+      "bytes": 52606
+    },
+    {
+      "kind": "recycler",
+      "name": "Recycler",
+      "sourceKind": "recycler",
+      "sourceName": "Recycler",
+      "sourcePath": "nodes/recycler.webp",
+      "path": "/art/battlenode/nodes/recycler.webp",
+      "sha256": "6c8fa92be984a56268af98f05c3cf876d10cde2b849cbb6146f40fe27754d82c",
+      "bytes": 64136
+    },
+    {
+      "kind": "ordnance-foundry",
+      "name": "Ordnance Foundry",
+      "sourceKind": "ordnance-foundry",
+      "sourceName": "Ordnance Foundry",
+      "sourcePath": "nodes/ordnance-foundry.webp",
+      "path": "/art/battlenode/nodes/ordnance-foundry.webp",
+      "sha256": "afddaaba3f651d0e2a52adfe5694b031644a2eb2ce27cbe4def220ef8a8ff63d",
+      "bytes": 72348
+    },
+    {
+      "kind": "scrap-bomb",
+      "name": "Scrap Bomb",
+      "sourceKind": "scrap-bomb",
+      "sourceName": "Scrap Bomb",
+      "sourcePath": "nodes/scrap-bomb.webp",
+      "path": "/art/battlenode/nodes/scrap-bomb.webp",
+      "sha256": "5efea213b1734b919af68810210811114e20932b1444fcdc483202eb69095244",
+      "bytes": 90824
+    },
+    {
+      "kind": "weaponmaster",
+      "name": "Weaponmaster",
+      "sourceKind": "weaponmaster",
+      "sourceName": "Weaponmaster",
+      "sourcePath": "nodes/weaponmaster.webp",
+      "path": "/art/battlenode/nodes/weaponmaster.webp",
+      "sha256": "a4bb17de27345224bb5ddac0c16083c9de8ff8358a3a87525b7565324df0411d",
+      "bytes": 58654
+    },
+    {
+      "kind": "inferno",
+      "name": "Inferno",
+      "sourceKind": "inferno",
+      "sourceName": "Inferno",
+      "sourcePath": "nodes/inferno.webp",
+      "path": "/art/battlenode/nodes/inferno.webp",
+      "sha256": "99906c5d9539da39e490d57cdefbbbeda326d917b18a11599a92ac8763755ef7",
+      "bytes": 78118
+    },
+    {
+      "kind": "hemorrhage",
+      "name": "Hemorrhage",
+      "sourceKind": "hemorrhage",
+      "sourceName": "Hemorrhage",
+      "sourcePath": "nodes/hemorrhage.webp",
+      "path": "/art/battlenode/nodes/hemorrhage.webp",
+      "sha256": "b5f80742c89880f31f4d2de8398b60201b8613df6e9a247ba94fec0e09dcf7bd",
+      "bytes": 77390
     }
   ],
   "unmatchedCards": [

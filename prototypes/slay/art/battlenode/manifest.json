@@ -610,6 +610,146 @@
       "path": "/art/battlenode/nodes/hemorrhage.webp",
       "sha256": "b5f80742c89880f31f4d2de8398b60201b8613df6e9a247ba94fec0e09dcf7bd",
       "bytes": 77390
+    },
+    {
+      "kind": "plague-cask",
+      "name": "Plague Cask",
+      "sourceKind": "plague-flask",
+      "sourceName": "Plague Flask",
+      "sourcePath": "nodes/poison-flasks.webp",
+      "path": "/art/battlenode/nodes/poison-flasks.webp",
+      "sha256": "8c6324be6f785f0ab315953339ffade918cb0b2fb8b6fa6f897903d00b6b5e53",
+      "bytes": 48810
+    },
+    {
+      "kind": "miasma-bomb",
+      "name": "Miasma Bomb",
+      "sourceKind": "miasma-bomb",
+      "sourceName": "Miasma Bomb",
+      "sourcePath": "nodes/miasma-bomb.webp",
+      "path": "/art/battlenode/nodes/miasma-bomb.webp",
+      "sha256": "a922464024fe0fd6913ee797cf2ff02a9789f5f9bb4816bb33980ce81ac7bdd7",
+      "bytes": 47936
+    },
+    {
+      "kind": "toxic-coating",
+      "name": "Toxic Coating",
+      "sourceKind": "toxic-coating",
+      "sourceName": "Toxic Coating",
+      "sourcePath": "nodes/toxic-coating.webp",
+      "path": "/art/battlenode/nodes/toxic-coating.webp",
+      "sha256": "48c368d94bf6976a08540ee610e6e18fa7247238065d4c20d3fe1062eba6f482",
+      "bytes": 50574
+    },
+    {
+      "kind": "plague-coating",
+      "name": "Plague Coating",
+      "sourceKind": "plague-coating",
+      "sourceName": "Plague Coating",
+      "sourcePath": "nodes/plague-coating.webp",
+      "path": "/art/battlenode/nodes/plague-coating.webp",
+      "sha256": "53d2ff8659c4648abdbefd77f7b4e00ba36d3a4a2d55b81bd156856d8dbf36d9",
+      "bytes": 74624
+    },
+    {
+      "kind": "venom-extractor",
+      "name": "Venom Extractor",
+      "sourceKind": "venom-extractor",
+      "sourceName": "Venom Extractor",
+      "sourcePath": "nodes/venom-extractor.webp",
+      "path": "/art/battlenode/nodes/venom-extractor.webp",
+      "sha256": "dbe59bd67ac5b8f7d3ba282fac25508605801f7ea42193f39dcd14fb07affd15",
+      "bytes": 44566
+    },
+    {
+      "kind": "poison-orb",
+      "name": "Poison Orb",
+      "sourceKind": "poison-orb",
+      "sourceName": "Poison Orb",
+      "sourcePath": "nodes/poison-orb.webp",
+      "path": "/art/battlenode/nodes/poison-orb.webp",
+      "sha256": "4bf8a45396515c9614ba9231fe34cadce5f3ce7bb5624794d46fbae1b1a7f15c",
+      "bytes": 44584
+    },
+    {
+      "kind": "affliction",
+      "name": "Affliction",
+      "sourceKind": "affliction",
+      "sourceName": "Affliction",
+      "sourcePath": "nodes/affliction.webp",
+      "path": "/art/battlenode/nodes/affliction.webp",
+      "sha256": "931c090785af2cce81bde0c2a278767024306692511ba71b64b93457d42fa0c6",
+      "bytes": 44160
+    },
+    {
+      "kind": "contagion",
+      "name": "Contagion",
+      "sourceKind": "contagion",
+      "sourceName": "Contagion",
+      "sourcePath": "nodes/contagion.webp",
+      "path": "/art/battlenode/nodes/contagion.webp",
+      "sha256": "dac17dd57bd7a30752ab592e726f33b179caa3d6af36205ac3f6b6cc38944d9e",
+      "bytes": 35562
+    },
+    {
+      "kind": "capacitor",
+      "name": "Capacitor",
+      "sourceKind": "capacitor",
+      "sourceName": "Capacitor",
+      "sourcePath": "nodes/capacitor.webp",
+      "path": "/art/battlenode/nodes/capacitor.webp",
+      "sha256": "cfc20c14e255fd7e5aac5e70cc28809d85a67a8461530de3e1377c7055b67104",
+      "bytes": 54772
+    },
+    {
+      "kind": "supercapacitor",
+      "name": "Supercapacitor",
+      "sourceKind": "supercapacitor",
+      "sourceName": "Supercapacitor",
+      "sourcePath": "nodes/supercapacitor.webp",
+      "path": "/art/battlenode/nodes/supercapacitor.webp",
+      "sha256": "2c60419ed0f15f330f2c9db12fa541743ed129d5807483a6a730eb1dfcb248cc",
+      "bytes": 84548
+    },
+    {
+      "kind": "overcharger",
+      "name": "Overcharger",
+      "sourceKind": "overcharger",
+      "sourceName": "Overcharger",
+      "sourcePath": "nodes/overcharger.webp",
+      "path": "/art/battlenode/nodes/overcharger.webp",
+      "sha256": "35177bd7b6158906c2b00676ac92185df485447cff71aeaf5eb8c9d6db2b7d09",
+      "bytes": 65610
+    },
+    {
+      "kind": "critical-mass",
+      "name": "Critical Mass",
+      "sourceKind": "critical-mass",
+      "sourceName": "Critical Mass",
+      "sourcePath": "nodes/critical-mass.webp",
+      "path": "/art/battlenode/nodes/critical-mass.webp",
+      "sha256": "02c50b087703d8a9b450df0035505a1eac328cb81e9dddbd1ad12ec1a30716bb",
+      "bytes": 89562
+    },
+    {
+      "kind": "whetstone",
+      "name": "Whetstone",
+      "sourceKind": "whetstone",
+      "sourceName": "Whetstone",
+      "sourcePath": "nodes/whetstone.webp",
+      "path": "/art/battlenode/nodes/whetstone.webp",
+      "sha256": "d87abad6856780f74f261ec6a982c36b4c73a5c19c607596352c5dd62b127d31",
+      "bytes": 48684
+    },
+    {
+      "kind": "whip",
+      "name": "Whip",
+      "sourceKind": "whip",
+      "sourceName": "Whip",
+      "sourcePath": "nodes/whip.webp",
+      "path": "/art/battlenode/nodes/whip.webp",
+      "sha256": "167ff38c49b7618dfd7ad4a761d42206d423cf9fc3908c84dea598091be55d50",
+      "bytes": 62280
     }
   ],
   "unmatchedCards": [
@@ -722,6 +862,54 @@
       "path": "/art/battlenode/enemy-skeleton.webp",
       "sha256": "c04b190cc053959a81bbe41a6306e42c9e1f2f6f569351601d81ed5e8c051c7a",
       "bytes": 57114
+    },
+    {
+      "kind": "thunder-toad",
+      "name": "Thunder Toad",
+      "sourcePath": "enemy-thunder-toad.webp",
+      "path": "/art/battlenode/enemy-thunder-toad.webp",
+      "sha256": "31a2b3b5377132aed0e8cf81362a2f29b9168255bde70cd11adffb7d7ad0bf93",
+      "bytes": 66784
+    },
+    {
+      "kind": "frenzy-skeleton",
+      "name": "Frenzy Skeleton",
+      "sourcePath": "enemy-frenzy-skeleton.webp",
+      "path": "/art/battlenode/enemy-frenzy-skeleton.webp",
+      "sha256": "57675d1258b04bc26175c42be95e4494107ac534bdbbf6bc297b914f9b22c88f",
+      "bytes": 44612
+    },
+    {
+      "kind": "graveyard-man",
+      "name": "Graveyard Man",
+      "sourcePath": "enemy-graveyard-man.webp",
+      "path": "/art/battlenode/enemy-graveyard-man.webp",
+      "sha256": "19315cff8102e5cc5a802bd88e35ac2f4992f421fea5a93f3744df5a49b68c20",
+      "bytes": 56932
+    },
+    {
+      "kind": "dr-lee",
+      "name": "Dr Lee",
+      "sourcePath": "enemy-dr-lee.webp",
+      "path": "/art/battlenode/enemy-dr-lee.webp",
+      "sha256": "d0580cd31b4224652b4030b05aa4035485d614f013f056b8e37213d75dc79e77",
+      "bytes": 80380
+    },
+    {
+      "kind": "reaper",
+      "name": "The Reaper",
+      "sourcePath": "enemy-reaper.webp",
+      "path": "/art/battlenode/enemy-reaper.webp",
+      "sha256": "f8656626ba3bfbf32d181a0741520ef862576fd6e830e2118adbad18d2b885b2",
+      "bytes": 65490
+    },
+    {
+      "kind": "lady-bellamina",
+      "name": "Lady Bellamina",
+      "sourcePath": "enemy-lady-bellamina.webp",
+      "path": "/art/battlenode/enemy-lady-bellamina.webp",
+      "sha256": "597e2d96da501e4c4777235ce69359d43afb136900bc90661b4de519764efee4",
+      "bytes": 59312
     }
   ]
 }

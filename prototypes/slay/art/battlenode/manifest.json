@@ -750,6 +750,16 @@
       "path": "/art/battlenode/nodes/whip.webp",
       "sha256": "167ff38c49b7618dfd7ad4a761d42206d423cf9fc3908c84dea598091be55d50",
       "bytes": 62280
+    },
+    {
+      "kind": "flashpoint",
+      "name": "Flashpoint",
+      "sourceKind": "flashpoint",
+      "sourceName": "Flashpoint",
+      "sourcePath": "nodes/flashpoint.webp",
+      "path": "/art/battlenode/nodes/flashpoint.png",
+      "sha256": "0cf66902ce9ce58eed2bedf586a6bb985edb9c71aa6034558125bc9a2b60b3ef",
+      "bytes": 455534
     }
   ],
   "unmatchedCards": [
